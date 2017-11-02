@@ -1,1 +1,1 @@
-Git Pushes
+Git pushes
